@@ -24,7 +24,6 @@ public class Problem18 {
     }
 
 
-
     public static void main(String[] args) {
         int[] arr = new int[]{1, 5, 4, 3};
         System.out.println(maxWater(arr));
